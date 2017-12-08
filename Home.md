@@ -5,6 +5,6 @@ Team members:
 * Architkshk
 * candy02058912
 * highskillzz
-* X140hu4 (PM)
+* X140hu4 (**PM**)
 
-End Product:
+End Product: _work in progress_
